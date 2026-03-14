@@ -1,0 +1,28 @@
+2026-02-28 09:12:01 INFO  AuthService        User login successful userId=U1001 ip=192.168.1.10
+2026-02-28 09:12:05 INFO  PaymentService     Payment created orderId=ORD001 amount=120.50 currency=JPY
+2026-02-28 09:13:11 WARN  InventoryService   Low stock productId=P900 remaining=3
+2026-02-28 09:14:22 ERROR PaymentService     Payment failed orderId=ORD002 reason=INSUFFICIENT_FUNDS
+2026-02-28 09:15:33 INFO  AuthService        User logout userId=U1001
+2026-02-28 09:16:10 INFO  OrderService       Order shipped orderId=ORD001 carrier=Yamato
+2026-02-28 09:17:45 ERROR DatabaseService    Connection timeout retry=1
+2026-02-28 09:18:02 INFO  AuthService        User login successful userId=U2002 ip=192.168.1.21
+2026-02-28 09:19:18 WARN  PaymentService     Slow response detected latency=3200ms
+2026-02-28 09:20:40 INFO  OrderService       Order created orderId=ORD003 userId=U2002
+2026-02-28 09:22:01 ERROR DatabaseService    Deadlock detected transactionId=T8891
+2026-02-28 09:23:55 INFO  PaymentService     Payment created orderId=ORD003 amount=89.99 currency=JPY
+2026-02-28 09:24:13 INFO  AuthService        Password changed userId=U2002
+2026-02-28 09:25:37 WARN  InventoryService   Low stock productId=P500 remaining=5
+2026-02-28 09:27:48 ERROR OrderService       Order cancellation failed orderId=ORD004 reason=NOT_FOUND
+2026-02-28 09:29:12 INFO  AuthService        User login successful userId=U3003 ip=10.0.0.3
+2026-02-28 09:31:55 INFO  OrderService       Order created orderId=ORD005 userId=U3003
+2026-02-28 09:33:07 ERROR PaymentService     External gateway timeout provider=Stripe
+2026-02-28 09:35:22 INFO  PaymentService     Payment created orderId=ORD005 amount=300.00 currency=JPY
+2026-02-28 09:36:41 WARN  AuthService        Multiple failed login attempts userId=U4004
+2026-02-28 09:38:59 INFO  System             Scheduled job started job=DailyCleanup
+2026-02-28 09:40:03 INFO  System             Scheduled job finished job=DailyCleanup duration=64s
+2026-02-28 09:42:17 ERROR DatabaseService    Query execution failed queryId=Q112
+2026-02-28 09:44:28 INFO  AuthService        User logout userId=U3003
+2026-02-28 09:45:50 WARN  PaymentService     Currency conversion delay provider=FXAPI
+2026-02-28 09:47:33 INFO  OrderService       Order shipped orderId=ORD005 carrier=Sagawa
+2026-02-28 09:49:01 ERROR System             Disk usage critical usage=95%
+2026-02-28 09:50:44 INFO  System             Alert sent admin=true
